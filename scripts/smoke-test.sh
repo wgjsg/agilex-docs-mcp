@@ -7,7 +7,7 @@
 # Requires: curl, python3 (stdlib only).
 set -euo pipefail
 
-EP="${1:-https://service.agilex.ai/agilex-docs/mcp}"
+EP="${1:-https://www.agilex.ai/docs/mcp}"
 # Initialised from the server, not invented: this endpoint is stateless and does
 # not allocate a session id, so sending a made-up one is wrong. PROTO is taken
 # from the initialize result (the negotiated version), SID from its response

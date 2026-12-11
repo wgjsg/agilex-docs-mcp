@@ -3,7 +3,7 @@
 One endpoint for every client:
 
 ```
-https://service.agilex.ai/agilex-docs/mcp
+https://www.agilex.ai/docs/mcp
 ```
 
 Streamable HTTP, single endpoint, stateless. No API key, no local process.
@@ -14,11 +14,11 @@ Sections below are ordered by how common each client is — start at the top.
 
 | # | Client | Fastest path |
 |---|---|---|
-| 1 | **Claude Code** | `claude mcp add --scope user --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp` |
-| 2 | **Codex CLI** | `codex mcp add agilex-docs --url https://service.agilex.ai/agilex-docs/mcp` |
+| 1 | **Claude Code** | `claude mcp add --scope user --transport http agilex-docs https://www.agilex.ai/docs/mcp` |
+| 2 | **Codex CLI** | `codex mcp add agilex-docs --url https://www.agilex.ai/docs/mcp` |
 | 3 | **Cursor** | [one-click install](cursor://anysphere.cursor-deeplink/mcp/install?name=agilex-docs&config=eyJ1cmwiOiJodHRwczovL3NlcnZpY2UuYWdpbGV4LmFpL2FnaWxleC1kb2NzL21jcCJ9) |
 | 4 | **VS Code / Copilot** | `Ctrl+Shift+P` → `MCP: Add Server` → HTTP → paste the URL |
-| 5 | **Claude Desktop / Cline / anything stdio-only** | `npx -y mcp-remote https://service.agilex.ai/agilex-docs/mcp` |
+| 5 | **Claude Desktop / Cline / anything stdio-only** | `npx -y mcp-remote https://www.agilex.ai/docs/mcp` |
 | 6 | **Cherry Studio** | Settings → MCP Servers → `streamableHttp` |
 | 7 | **DeepSeek Harness** | `dsh web --patch examples/agilex-docs.cordis.yml` |
 | 8 | **ChatGPT** | custom connector, paid plan + web only |
@@ -29,10 +29,10 @@ Sections below are ordered by how common each client is — start at the top.
 
 ```bash
 # all projects
-claude mcp add --scope user --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp
+claude mcp add --scope user --transport http agilex-docs https://www.agilex.ai/docs/mcp
 
 # this project only — writes .mcp.json, safe to commit and share
-claude mcp add --scope project --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp
+claude mcp add --scope project --transport http agilex-docs https://www.agilex.ai/docs/mcp
 
 claude mcp list
 claude mcp get agilex-docs
@@ -45,7 +45,7 @@ claude mcp get agilex-docs
   "mcpServers": {
     "agilex-docs": {
       "type": "http",
-      "url": "https://service.agilex.ai/agilex-docs/mcp"
+      "url": "https://www.agilex.ai/docs/mcp"
     }
   }
 }
@@ -60,13 +60,13 @@ Codex stores MCP servers in `~/.codex/config.toml` (or a trusted project's
 share this file.
 
 ```bash
-codex mcp add agilex-docs --url https://service.agilex.ai/agilex-docs/mcp
+codex mcp add agilex-docs --url https://www.agilex.ai/docs/mcp
 codex mcp list
 ```
 
 ```toml
 [mcp_servers.agilex-docs]
-url = "https://service.agilex.ai/agilex-docs/mcp"
+url = "https://www.agilex.ai/docs/mcp"
 ```
 
 `/mcp` inside Codex lists active servers. Codex reads the server's `instructions`
@@ -88,7 +88,7 @@ Or `.cursor/mcp.json` (project) / `~/.cursor/mcp.json` (global):
 {
   "mcpServers": {
     "agilex-docs": {
-      "url": "https://service.agilex.ai/agilex-docs/mcp"
+      "url": "https://www.agilex.ai/docs/mcp"
     }
   }
 }
@@ -112,7 +112,7 @@ Or `.vscode/mcp.json` — the top-level key is `servers` here, **not** `mcpServe
   "servers": {
     "agilex-docs": {
       "type": "http",
-      "url": "https://service.agilex.ai/agilex-docs/mcp"
+      "url": "https://www.agilex.ai/docs/mcp"
     }
   }
 }
@@ -125,7 +125,7 @@ MCP Servers → Remote Servers → Add:
 | Field | Value |
 |---|---|
 | Name | `agilex-docs` |
-| URL | `https://service.agilex.ai/agilex-docs/mcp` |
+| URL | `https://www.agilex.ai/docs/mcp` |
 | Transport | `Streamable HTTP` |
 
 ### Continue
@@ -136,7 +136,7 @@ MCP Servers → Remote Servers → Add:
 mcpServers:
   - name: agilex-docs
     type: streamable-http
-    url: https://service.agilex.ai/agilex-docs/mcp
+    url: https://www.agilex.ai/docs/mcp
 ```
 
 Continue's `type` values are `stdio`, `sse`, `streamable-http`.
@@ -151,7 +151,7 @@ MCP tools only work in agent mode.
   "mcpServers": {
     "agilex-docs": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://service.agilex.ai/agilex-docs/mcp"]
+      "args": ["-y", "mcp-remote", "https://www.agilex.ai/docs/mcp"]
     }
   }
 }
@@ -173,7 +173,7 @@ Settings → **MCP Servers** → Add → type **streamableHttp**:
 |---|---|
 | Name | `agilex-docs` |
 | Type | `streamableHttp` |
-| URL | `https://service.agilex.ai/agilex-docs/mcp` |
+| URL | `https://www.agilex.ai/docs/mcp` |
 
 Pasting the `mcpServers` JSON also works — Cherry Studio imports it.
 
@@ -190,7 +190,7 @@ Pasting the `mcpServers` JSON also works — Cherry Studio imports it.
       config:
         serverName: agilex-docs
         transport: streamable-http
-        url: https://service.agilex.ai/agilex-docs/mcp
+        url: https://www.agilex.ai/docs/mcp
 ```
 
 ```bash
@@ -211,7 +211,7 @@ Settings → **Connectors** → Advanced → enable **Developer mode** → Creat
 | Field | Value |
 |---|---|
 | Name | `AgileX Docs` |
-| MCP Server URL | `https://service.agilex.ai/agilex-docs/mcp` |
+| MCP Server URL | `https://www.agilex.ai/docs/mcp` |
 | Authentication | `No authentication` |
 
 ---
@@ -226,7 +226,7 @@ wrap it:
   "mcpServers": {
     "agilex-docs": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://service.agilex.ai/agilex-docs/mcp"]
+      "args": ["-y", "mcp-remote", "https://www.agilex.ai/docs/mcp"]
     }
   }
 }
