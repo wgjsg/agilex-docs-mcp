@@ -1,6 +1,6 @@
-# AGILEX Docs MCP（中文）
+# AgileX Docs MCP（中文）
 
-松灵机器人（AGILEX）官方产品文档检索服务。**只读、免密钥**，传输方式为 **Streamable HTTP**。
+松灵机器人（AgileX）官方产品文档检索服务。**只读、免密钥**，传输方式为 **Streamable HTTP**。
 
 写对接代码前先查手册，而不是猜波特率、帧格式和引脚定义。
 
@@ -174,6 +174,6 @@ url = "https://service.agilex.ai/agilex-docs/mcp"
 - 说明页：<https://service.agilex.ai/agilex-docs/>
 - 调用统计：<https://service.agilex.ai/agilex-docs/stats>（仅限受邀成员，邮箱登录）
 - ModelScope 魔搭：<https://modelscope.cn/mcp/servers/Vicious/agilex-docs>
-- 官方 MCP Registry：`ai.agilex.service/docs`（v1.9.2）
+- 官方 MCP Registry：`ai.agilex.service/docs`（v1.10.1）
 - 公开仓库：<https://github.com/wgjsg/agilex-docs-mcp>
 - awesome-remote-mcp-servers：Developer Tools 段（2026-11-17 收录）

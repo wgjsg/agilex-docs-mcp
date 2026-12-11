@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# End-to-end check against the live AGILEX Docs MCP endpoint.
+# End-to-end check against the live AgileX Docs MCP endpoint.
 # initialize -> tools/list -> tools/call (search_docs) -> tools/call (get_doc)
 #
 # Usage: ./scripts/smoke-test.sh [endpoint]

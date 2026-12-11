@@ -210,7 +210,7 @@ Settings → **Connectors** → Advanced → enable **Developer mode** → Creat
 
 | Field | Value |
 |---|---|
-| Name | `AGILEX Docs` |
+| Name | `AgileX Docs` |
 | MCP Server URL | `https://service.agilex.ai/agilex-docs/mcp` |
 | Authentication | `No authentication` |
 
