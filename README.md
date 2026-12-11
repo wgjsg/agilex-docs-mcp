@@ -7,8 +7,8 @@
 
 Official product documentation for **AgileX Robotics (松灵机器人)** — user manuals,
 CAN 2.0B protocol references, firmware notes, SDK tech posts and after-sales FAQ for
-`piper`, `pika`, `nero`, `ranger`, `limo`, `scout`, `bunker`, `hunter`, `tracer`,
-`umr`, `cobot_magic` and `aloha`.
+`PiPER`, `PiKA`, `NERO`, `RANGER`, `LIMO`, `SCOUT`, `BUNKER`, `HUNTER`, `TRACER`,
+`UMR` and `COBOT MAGIC`.
 
 Point your AI coding assistant at this server **before** writing integration code
 for AgileX hardware, so it consults the real manual instead of guessing baud rates,
@@ -365,18 +365,18 @@ MCP access therefore does not depend on the visitor login on the knowledge base.
 Search and reading work anonymously; only the human-facing page `url` redirects
 to a visitor login (that gate exists for access logging, not authorization).
 
-When a query names a product (`pika 固件升级`, `ranger CAN 波特率`), results are
+When a query names a product (`PiKA 固件升级`, `RANGER CAN 波特率`), results are
 restricted to that product's documents. If the product has not documented the
 topic, the reply is an empty result set with a hint saying so — it never falls
 back to another product's manual. Cross-product fallback is the dangerous
-failure mode here: a user could follow PiPER flashing steps on a PIKA.
+failure mode here: a user could follow PiPER flashing steps on a PiKA.
 
 | | |
 |---|---|
-| Documents | **655** (identical, space by space, to the "文档 N" counters a logged-in visitor sees) |
-| Pages with content | **619** |
-| Of those, ≥500 chars of prose | 498 (`substantial` in `/health`; a length statistic, not a content check) |
-| Container / empty entries | 36 (excluded from search) |
+| Documents | **666** (identical, space by space, to the "文档 N" counters a logged-in visitor sees) |
+| Pages with content | **635** |
+| Of those, ≥500 chars of prose | 514 (`substantial` in `/health`; a length statistic, not a content check) |
+| Container / empty entries | 31 (excluded from search) |
 | Group nodes (📁) | 121 (folder-only, not counted as documents — same rule as the KB UI) |
 | Spaces | **35** |
 | Characters | ~3.6 M |
@@ -463,7 +463,7 @@ scripts/smoke-test.sh        end-to-end check against the live endpoint
 | Directory | Entry | Link |
 |---|---|---|
 | **ModelScope 魔搭** | Chinese listing, Cursor one-click install | <https://modelscope.cn/mcp/servers/Vicious/agilex-docs> |
-| **Official MCP Registry** | `ai.agilex.service/docs` v1.10.1 | <https://registry.modelcontextprotocol.io/?q=agilex> |
+| **Official MCP Registry** | `ai.agilex.service/docs` v1.10.2 | <https://registry.modelcontextprotocol.io/?q=agilex> |
 | **Glama** | TDQS **A (4.3/5)** | <https://glama.ai/mcp/connectors/ai.agilex.service/docs> |
 | **GitHub** | this repository, MIT | <https://github.com/wgjsg/agilex-docs-mcp> |
 | **awesome-remote-mcp-servers** | listed under Developer Tools (merged 2026-11-17) | <https://github.com/punkpeye/awesome-remote-mcp-servers> |

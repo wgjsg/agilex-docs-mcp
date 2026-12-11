@@ -20,9 +20,9 @@ https://service.agilex.ai/agilex-docs/mcp
 
 ## 覆盖内容
 
-655 篇公开文档（619 篇有正文，其中 498 篇正文超过 500 字符；另有 36 个目录页或尚未编写的条目不参与检索）、35 个空间。计数口径与知识库卡片上的「文档 N」一致：只算文档，不算 121 个 📁 分组目录。范围与松灵知识库「访客登录」后可见的内容逐篇一致，标注「内部」「非对外」的空间不在其中。覆盖以下产品线：
+666 篇公开文档（635 篇有正文，其中 514 篇正文超过 500 字符；另有 31 个目录页或尚未编写的条目不参与检索）、35 个空间。计数口径与知识库卡片上的「文档 N」一致：只算文档，不算 121 个 📁 分组目录。范围与松灵知识库「访客登录」后可见的内容逐篇一致，标注「内部」「非对外」的空间不在其中。覆盖以下产品线：
 
-`piper` · `pika` · `nero` · `ranger` · `limo` · `scout` · `bunker` · `hunter` · `tracer` · `umr` · `cobot_magic` · `aloha`
+`PiPER` · `PiKA` · `NERO` · `RANGER` · `LIMO` · `SCOUT` · `BUNKER` · `HUNTER` · `TRACER` · `UMR` · `COBOT MAGIC`
 
 | 类型 | 内容 |
 |---|---|
@@ -42,7 +42,7 @@ https://service.agilex.ai/agilex-docs/mcp
 | `list_docs` | 列某个空间的文档 | `space`、`limit`、`offset` |
 | `list_spaces` | 列公开空间与文档数 | — |
 
-查询里点名产品（如 `pika 固件升级`）时，只返回该产品的文档；若该产品没有收录
+查询里点名产品（如 `PiKA 固件升级`）时，只返回该产品的文档；若该产品没有收录
 这个主题，返回空结果并提示未覆盖，不会改用其他产品的资料代替。
 
 字段语义：`find_in_doc` 的 `count` 是**总命中段数**，`returned` 才是本次返回条数，
@@ -174,6 +174,6 @@ url = "https://service.agilex.ai/agilex-docs/mcp"
 - 说明页：<https://service.agilex.ai/agilex-docs/>
 - 调用统计：<https://service.agilex.ai/agilex-docs/stats>（仅限受邀成员，邮箱登录）
 - ModelScope 魔搭：<https://modelscope.cn/mcp/servers/Vicious/agilex-docs>
-- 官方 MCP Registry：`ai.agilex.service/docs`（v1.10.1）
+- 官方 MCP Registry：`ai.agilex.service/docs`（v1.10.2）
 - 公开仓库：<https://github.com/wgjsg/agilex-docs-mcp>
 - awesome-remote-mcp-servers：Developer Tools 段（2026-11-17 收录）
