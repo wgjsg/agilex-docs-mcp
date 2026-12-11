@@ -24,13 +24,13 @@ frame formats or pinouts.
 
 | | |
 |---|---|
-| **MCP URL** | `https://service.agilex.ai/agilex-docs/mcp` |
+| **MCP URL** | `https://www.agilex.ai/docs/mcp` |
 | **Transport** | Streamable HTTP — single endpoint, stateless |
 | **Protocol** | `2025-11-25` (also answers `2025-06-18`, `2025-03-26`, `2024-11-05`) |
 | **Auth** | None. Read-only public docs, rate limited per IP |
 | **Registry** | `ai.agilex.service/docs` |
-| **Docs page** | <https://service.agilex.ai/agilex-docs/> |
-| **Health** | <https://service.agilex.ai/agilex-docs/health> |
+| **Docs page** | <https://www.agilex.ai/docs> |
+| **Health** | <https://www.agilex.ai/docs/mcp/health> |
 
 No API key, no OAuth, no local process. If your client speaks Streamable HTTP,
 you only need the URL.
@@ -43,18 +43,18 @@ Clients are listed in order of how common they are. Pick one.
 
 | # | Client | Setup |
 |---|---|---|
-| 1 | **Claude Code** | `claude mcp add --scope user --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp` |
-| 2 | **Codex CLI** | `codex mcp add agilex-docs --url https://service.agilex.ai/agilex-docs/mcp` |
+| 1 | **Claude Code** | `claude mcp add --scope user --transport http agilex-docs https://www.agilex.ai/docs/mcp` |
+| 2 | **Codex CLI** | `codex mcp add agilex-docs --url https://www.agilex.ai/docs/mcp` |
 | 3 | **Cursor** | [one-click install](cursor://anysphere.cursor-deeplink/mcp/install?name=agilex-docs&config=eyJ1cmwiOiJodHRwczovL3NlcnZpY2UuYWdpbGV4LmFpL2FnaWxleC1kb2NzL21jcCJ9), or the JSON below |
 | 4 | **VS Code / Copilot** | `Ctrl+Shift+P` → `MCP: Add Server` → HTTP → paste the URL |
-| 5 | Anything stdio-only | `npx -y mcp-remote https://service.agilex.ai/agilex-docs/mcp` |
+| 5 | Anything stdio-only | `npx -y mcp-remote https://www.agilex.ai/docs/mcp` |
 
 ```bash
 # 1) Claude Code — all projects
-claude mcp add --scope user --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp
+claude mcp add --scope user --transport http agilex-docs https://www.agilex.ai/docs/mcp
 
 # 2) Codex CLI — writes ~/.codex/config.toml
-codex mcp add agilex-docs --url https://service.agilex.ai/agilex-docs/mcp
+codex mcp add agilex-docs --url https://www.agilex.ai/docs/mcp
 ```
 
 Cursor one-click:
@@ -70,7 +70,7 @@ Cherry Studio, Continue, Zed, LibreChat, Dify …):
 {
   "mcpServers": {
     "agilex-docs": {
-      "url": "https://service.agilex.ai/agilex-docs/mcp"
+      "url": "https://www.agilex.ai/docs/mcp"
     }
   }
 }
@@ -162,7 +162,7 @@ only of generic terms (e.g. just `CAN`) still returns matches.
       "doc_id": "01a06659-2d4e-7029-bc64-63f9352b34a6",
       "title": "PIPER X 用户手册(CN)",
       "space": "AGX-机械臂产品手册",
-      "url": "https://kb.agilex.ai/s/agx-robot-arm-products-cn-en/p/pWVjLJsYc0",
+      "url": "https://www.agilex.ai/docs/s/agx-robot-arm-products-cn-en/p/pWVjLJsYc0",
       "score": 18.42,
       "chars": 13264,
       "snippet": "...CAN通信标准采用的是CAN2.0B标准，通讯波特率为1000K..."
@@ -176,7 +176,7 @@ only of generic terms (e.g. just `CAN`) still returns matches.
 {
   "doc_id": "01a06659-2d4e-7029-bc64-63f9352b34a6",
   "title": "PIPER X 用户手册(CN)",
-  "url": "https://kb.agilex.ai/s/agx-robot-arm-products-cn-en/p/pWVjLJsYc0",
+  "url": "https://www.agilex.ai/docs/s/agx-robot-arm-products-cn-en/p/pWVjLJsYc0",
   "chars": 13264,
   "offset": 0,
   "truncated": true,
@@ -190,7 +190,7 @@ only of generic terms (e.g. just `CAN`) still returns matches.
 {
   "doc_id": "01a06659-2d4e-7029-bc64-63f9352b34a6",
   "title": "PIPER X 用户手册(CN)",
-  "url": "https://kb.agilex.ai/s/agx-robot-arm-products-cn-en/p/pWVjLJsYc0",
+  "url": "https://www.agilex.ai/docs/s/agx-robot-arm-products-cn-en/p/pWVjLJsYc0",
   "chars": 13264,
   "query": "波特率",
   "count": 1,
@@ -218,10 +218,10 @@ only of generic terms (e.g. just `CAN`) still returns matches.
 
 ```bash
 # all projects
-claude mcp add --scope user --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp
+claude mcp add --scope user --transport http agilex-docs https://www.agilex.ai/docs/mcp
 
 # this project only (writes .mcp.json, can be committed)
-claude mcp add --scope project --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp
+claude mcp add --scope project --transport http agilex-docs https://www.agilex.ai/docs/mcp
 
 claude mcp list
 ```
@@ -231,14 +231,14 @@ claude mcp list
 <summary><b>Codex CLI</b></summary>
 
 ```bash
-codex mcp add agilex-docs --url https://service.agilex.ai/agilex-docs/mcp
+codex mcp add agilex-docs --url https://www.agilex.ai/docs/mcp
 ```
 
 or `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.agilex-docs]
-url = "https://service.agilex.ai/agilex-docs/mcp"
+url = "https://www.agilex.ai/docs/mcp"
 ```
 
 Inside Codex, `/mcp` lists active servers. Codex uses the server's `instructions`
@@ -254,7 +254,7 @@ field as global guidance, so the search-then-read workflow is already in place.
 {
   "mcpServers": {
     "agilex-docs": {
-      "url": "https://service.agilex.ai/agilex-docs/mcp"
+      "url": "https://www.agilex.ai/docs/mcp"
     }
   }
 }
@@ -274,7 +274,7 @@ Reload the window (`Ctrl+Shift+P` → Reload Window). Settings → MCP should li
   "servers": {
     "agilex-docs": {
       "type": "http",
-      "url": "https://service.agilex.ai/agilex-docs/mcp"
+      "url": "https://www.agilex.ai/docs/mcp"
     }
   }
 }
@@ -293,7 +293,7 @@ Claude Desktop only speaks stdio, so bridge the endpoint with `mcp-remote`:
   "mcpServers": {
     "agilex-docs": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://service.agilex.ai/agilex-docs/mcp"]
+      "args": ["-y", "mcp-remote", "https://www.agilex.ai/docs/mcp"]
     }
   }
 }
@@ -321,7 +321,7 @@ DSH connects through `@deepseek-ai/dsh-mcp-client`, configured as a Cordis overl
       config:
         serverName: agilex-docs
         transport: streamable-http
-        url: https://service.agilex.ai/agilex-docs/mcp
+        url: https://www.agilex.ai/docs/mcp
 ```
 
 ```bash
@@ -357,7 +357,7 @@ and cite URLs, the workflow usually happens without any extra prompting.
 ## Scope and data
 
 The corpus covers product documentation that is publicly accessible at
-<https://kb.agilex.ai>. Internal spaces are excluded: the service reads only
+<https://www.agilex.ai/docs>. Internal spaces are excluded: the service reads only
 publicly shared content and never authenticates, so internal documents cannot be
 reached through this endpoint.
 
@@ -425,11 +425,11 @@ Higher quota or a dedicated endpoint: contact AgileX (see [Feedback](#feedback))
 
 ```bash
 # health
-curl -s https://service.agilex.ai/agilex-docs/health | jq
+curl -s https://www.agilex.ai/docs/mcp/health | jq
 
 # MCP handshake — the reply is text/event-stream, so strip the "data: " prefix
 # before piping to jq (piping SSE straight into jq fails with a parse error)
-curl -s -X POST https://service.agilex.ai/agilex-docs/mcp \
+curl -s -X POST https://www.agilex.ai/docs/mcp \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json, text/event-stream' \
   -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"curl","version":"1"}}}' \
@@ -463,7 +463,7 @@ scripts/smoke-test.sh        end-to-end check against the live endpoint
 | Directory | Entry | Link |
 |---|---|---|
 | **ModelScope 魔搭** | Chinese listing, Cursor one-click install | <https://modelscope.cn/mcp/servers/Vicious/agilex-docs> |
-| **Official MCP Registry** | `ai.agilex.service/docs` v1.10.3 | <https://registry.modelcontextprotocol.io/?q=agilex> |
+| **Official MCP Registry** | `ai.agilex.service/docs` v1.11.0 | <https://registry.modelcontextprotocol.io/?q=agilex> |
 | **Glama** | TDQS **A (4.3/5)** | <https://glama.ai/mcp/connectors/ai.agilex.service/docs> |
 | **GitHub** | this repository, MIT | <https://github.com/wgjsg/agilex-docs-mcp> |
 | **awesome-remote-mcp-servers** | listed under Developer Tools (merged 2026-11-17) | <https://github.com/punkpeye/awesome-remote-mcp-servers> |

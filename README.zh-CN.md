@@ -7,7 +7,7 @@
 ## 接入地址
 
 ```
-https://service.agilex.ai/agilex-docs/mcp
+https://www.agilex.ai/docs/mcp
 ```
 
 | 项 | 值 |
@@ -66,10 +66,10 @@ https://service.agilex.ai/agilex-docs/mcp
 
 ```bash
 # 用户级（所有项目可用）
-claude mcp add --scope user --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp
+claude mcp add --scope user --transport http agilex-docs https://www.agilex.ai/docs/mcp
 
 # 仅当前项目（写入 .mcp.json，可提交到仓库共享）
-claude mcp add --scope project --transport http agilex-docs https://service.agilex.ai/agilex-docs/mcp
+claude mcp add --scope project --transport http agilex-docs https://www.agilex.ai/docs/mcp
 
 claude mcp list
 ```
@@ -77,14 +77,14 @@ claude mcp list
 ### 2. Codex CLI
 
 ```bash
-codex mcp add agilex-docs --url https://service.agilex.ai/agilex-docs/mcp
+codex mcp add agilex-docs --url https://www.agilex.ai/docs/mcp
 ```
 
 或写入 `~/.codex/config.toml`：
 
 ```toml
 [mcp_servers.agilex-docs]
-url = "https://service.agilex.ai/agilex-docs/mcp"
+url = "https://www.agilex.ai/docs/mcp"
 ```
 
 ### 3. Cursor
@@ -95,7 +95,7 @@ url = "https://service.agilex.ai/agilex-docs/mcp"
 {
   "mcpServers": {
     "agilex-docs": {
-      "url": "https://service.agilex.ai/agilex-docs/mcp"
+      "url": "https://www.agilex.ai/docs/mcp"
     }
   }
 }
@@ -113,7 +113,7 @@ url = "https://service.agilex.ai/agilex-docs/mcp"
   "servers": {
     "agilex-docs": {
       "type": "http",
-      "url": "https://service.agilex.ai/agilex-docs/mcp"
+      "url": "https://www.agilex.ai/docs/mcp"
     }
   }
 }
@@ -126,7 +126,7 @@ url = "https://service.agilex.ai/agilex-docs/mcp"
   "mcpServers": {
     "agilex-docs": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://service.agilex.ai/agilex-docs/mcp"]
+      "args": ["-y", "mcp-remote", "https://www.agilex.ai/docs/mcp"]
     }
   }
 }
@@ -145,7 +145,7 @@ url = "https://service.agilex.ai/agilex-docs/mcp"
       config:
         serverName: agilex-docs
         transport: streamable-http
-        url: https://service.agilex.ai/agilex-docs/mcp
+        url: https://www.agilex.ai/docs/mcp
 ```
 
 ## 使用建议
@@ -171,9 +171,9 @@ url = "https://service.agilex.ai/agilex-docs/mcp"
 
 ## 相关链接
 
-- 说明页：<https://service.agilex.ai/agilex-docs/>
+- 说明页：<https://www.agilex.ai/docs>
 - 调用统计：<https://service.agilex.ai/agilex-docs/stats>（仅限受邀成员，邮箱登录）
 - ModelScope 魔搭：<https://modelscope.cn/mcp/servers/Vicious/agilex-docs>
-- 官方 MCP Registry：`ai.agilex.service/docs`（v1.10.3）
+- 官方 MCP Registry：`ai.agilex.service/docs`（v1.11.0）
 - 公开仓库：<https://github.com/wgjsg/agilex-docs-mcp>
 - awesome-remote-mcp-servers：Developer Tools 段（2026-11-17 收录）
