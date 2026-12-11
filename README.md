@@ -8,7 +8,7 @@
 Official product documentation for **AgileX Robotics (松灵机器人)** — user manuals,
 CAN 2.0B protocol references, firmware notes, SDK tech posts and after-sales FAQ for
 `PiPER`, `PiKA`, `NERO`, `RANGER`, `LIMO`, `SCOUT`, `BUNKER`, `HUNTER`, `TRACER`,
-`UMR` and `COBOT MAGIC`.
+`UMR`, `T-REX` and `COBOT MAGIC`.
 
 Point your AI coding assistant at this server **before** writing integration code
 for AgileX hardware, so it consults the real manual instead of guessing baud rates,
@@ -463,7 +463,7 @@ scripts/smoke-test.sh        end-to-end check against the live endpoint
 | Directory | Entry | Link |
 |---|---|---|
 | **ModelScope 魔搭** | Chinese listing, Cursor one-click install | <https://modelscope.cn/mcp/servers/Vicious/agilex-docs> |
-| **Official MCP Registry** | `ai.agilex.service/docs` v1.10.2 | <https://registry.modelcontextprotocol.io/?q=agilex> |
+| **Official MCP Registry** | `ai.agilex.service/docs` v1.10.3 | <https://registry.modelcontextprotocol.io/?q=agilex> |
 | **Glama** | TDQS **A (4.3/5)** | <https://glama.ai/mcp/connectors/ai.agilex.service/docs> |
 | **GitHub** | this repository, MIT | <https://github.com/wgjsg/agilex-docs-mcp> |
 | **awesome-remote-mcp-servers** | listed under Developer Tools (merged 2026-11-17) | <https://github.com/punkpeye/awesome-remote-mcp-servers> |
